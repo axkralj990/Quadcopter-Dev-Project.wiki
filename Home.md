@@ -1,7 +1,4 @@
 # **Object Oriented Programming in Python**
-Object oriented programming (OOP) is the key to programming Python QT graphical user interfaces. This chapter will cover the basics of OOP in Python.
-OOP consists primarily from classes and objects. Objects are instances of classes. Most important features of a class are data and methods. Data are usually just values stored in variables that correspond to that class, whereas methods are functions specified within a class, that give a behavior to objects from that class. In OOP it is common to name classes with the first letter capitalized while objects with names all lower case. All of this is much easier to understand by looking at examples shown below.
-
 
 `#First example`
 
